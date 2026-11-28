@@ -2562,5 +2562,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-11-28T13:18"
+ },
+ {
+  "id": "48164499882139-r3",
+  "brand": "Yankee Candle",
+  "name": "Slow Bloom",
+  "kind": "Large Jar Candle",
+  "blurb": "Take a meandering stroll through a peaceful garden where dappled sunlight and gentle rains coax flowers into bloom. Breezy notes of sandalwood, jasmine, and whispering willow complement moments of carefree relaxation.",
+  "notes": [
+   "Sandalwood",
+   "Cedarwood",
+   "Carrot",
+   "Ylang Ylang",
+   "Rose"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Slow-Bloom-Large-Jar-2672617E.jpg?v=1776768783",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-slow-bloom-signature-large-jar-candle-2672617e%3Fvariant%3D48164499882139",
+  "price": 23.99,
+  "date": "2026-11-28",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-11-28T19:10"
+ },
+ {
+  "id": "48164501422235-r2",
+  "brand": "Yankee Candle",
+  "name": "Lemon Lavender",
+  "kind": "Reed Diffuser",
+  "blurb": "The uplifting, zesty scent of lemon combines with soothing lavender aromas to create Lemon Lavender — a refreshing blend that brings a touch of serenity to your space. Herbal notes at the center of the fragrance and hints of spice in the base create a perfect balance of invigoration and relaxation.",
+  "notes": [
+   "Tangerine",
+   "Lemon",
+   "Aromatic Lavender",
+   "Fruity Notes",
+   "Orange"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Reed_Diffuser_Box_Silo_Lemon_Lavender.jpg?v=1781779593",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-lemon-lavender-reed-diffuser-100ml-2653179e%3Fvariant%3D48164501422235",
+  "price": 13.59,
+  "date": "2026-11-28",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-11-28T15:56"
  }
 ]
