@@ -2667,5 +2667,45 @@
   "label": "Autumn scent",
   "slot": "b",
   "release": "2026-11-29T20:26"
+ },
+ {
+  "id": "48164505485467-r2",
+  "brand": "Yankee Candle",
+  "name": "Shimmering Christmas Tree",
+  "kind": "Small Jar Candle",
+  "blurb": "Decked in the warm glow of twinkling lights, the outdoor fir tree shimmers with drops of melted snow. Decorated with lavender sprigs and eucalyptus, its airy fragrance captures the natural beauty of the holidays.",
+  "notes": [
+   "Sparkling Aldehydes",
+   "Bergamot",
+   "Dewy Greens",
+   "Fir Needle",
+   "Lavender"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Shimmering-Christmas-Tree-Small-Jar-2244636.jpg?v=1776767303",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-shimmering-christmas-tree-signature-small-jar-candle-2244636%3Fvariant%3D48164505485467",
+  "price": 7.99,
+  "date": "2026-11-30",
+  "label": "Christmas scent",
+  "slot": "a",
+  "release": "2026-11-30T08:22"
+ },
+ {
+  "id": "42933165621403-r3",
+  "brand": "Yankee Candle",
+  "name": "Sparkling Cinnamon",
+  "kind": "Large Jar Candle",
+  "blurb": "Holiday glow… the spicy warmth of real imported stick cinnamon with a hint of cloves.",
+  "notes": [
+   "Cinnamon Spice Clove",
+   "Cardamom Bay Leaf",
+   "Cedarwood"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Sparkling-Cinnamon-Large-Jar-2235530-1.jpg?v=1776785812",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-sparkling-cinnamon-signature-large-jar-candle-1629975e%3Fvariant%3D42933165621403",
+  "price": 19.99,
+  "date": "2026-11-30",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-11-30T13:48"
  }
 ]
