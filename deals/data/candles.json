@@ -2707,5 +2707,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-11-30T13:48"
+ },
+ {
+  "id": "45470731829403-r3",
+  "brand": "Yankee Candle",
+  "name": "Munich Christmas Market",
+  "kind": "Large Jar Candle",
+  "blurb": "Visit a lively Christmas Market in Munich and tempt yourself with the scent of sweet biscuits with notes of orange, star anise, and dark chocolate.",
+  "notes": [
+   "Juicy Orange",
+   "Citrus Zest",
+   "Nutmeg",
+   "Star Anise",
+   "Crushed Cinnamon"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Yankee-Candle-munich-christmas-market-large-jar-01.jpg?v=1739443381",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-munich-christmas-market-signature-large-jar-candle-1759288e%3Fvariant%3D45470731829403",
+  "price": 26.99,
+  "date": "2026-12-01",
+  "label": "Christmas scent",
+  "slot": "a",
+  "release": "2026-12-01T13:42"
+ },
+ {
+  "id": "42896099508379-r3",
+  "brand": "Yankee Candle",
+  "name": "Coconut Beach",
+  "kind": "Large Jar Candle",
+  "blurb": "A taste of the tropics - warm coconut notes blended with scents of pineapple and vanilla.",
+  "notes": [
+   "Salty Air",
+   "Pineapple",
+   "Fresh Coconut",
+   "Lei Blossom",
+   "Airy Musk"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Coconut-Beach-Large-Jar-2235529-1.jpg?v=1776505284",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-coconut-beach-signature-large-jar-candle-1629967e%3Fvariant%3D42896099508379",
+  "price": 23.99,
+  "date": "2026-12-01",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-01T08:57"
  }
 ]
