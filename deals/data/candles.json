@@ -2980,5 +2980,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-05T08:41"
+ },
+ {
+  "id": "48164500668571-r4",
+  "brand": "Yankee Candle",
+  "name": "Sugared Cinnamon Apple",
+  "kind": "Large Jar Candle",
+  "blurb": "The delicious aroma of crunchy apple slices sugared with cinnamon and vanilla. This sweet and spicy fragrance will make you crave the fruits of autumn — or a big mug of cider.",
+  "notes": [
+   "Apple Slices",
+   "Cinnamon Cider",
+   "Sugar",
+   "Fresh Vanilla",
+   "Nutmeg"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Sugared-Cinnamon-Apple-Large-Jar-2671928E-1.jpg?v=1776797656",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-sugared-cinnamon-apple-signature-large-jar-candle-2671928e%3Fvariant%3D48164500668571",
+  "price": 23.99,
+  "date": "2026-12-05",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-05T21:03"
+ },
+ {
+  "id": "48164504273051-r2",
+  "brand": "Yankee Candle",
+  "name": "Iced Berry Lemonade",
+  "kind": "Small Jar Candle",
+  "blurb": "A refreshing fragrance blend of lemon, tart grapefruit, and strawberry aromas, chilled and ready for enjoying on a beautiful, shaded patio. Yuzu and pineapple scents enliven the heart of the fragrance, while vanilla bean and violet leaf notes add depth.",
+  "notes": [
+   "Strawberry Leaf",
+   "Lemon Sugar",
+   "Sweet Mandarin",
+   "Ruby Red Grapefruit",
+   "Yuzu"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Iced-Berry-Lemonade-Small-Jar-2244656.jpg?v=1776689450",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-iced-berry-lemonade-signature-small-jar-candle-2244656%3Fvariant%3D48164504273051",
+  "price": 7.99,
+  "date": "2026-12-05",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-05T18:04"
  }
 ]

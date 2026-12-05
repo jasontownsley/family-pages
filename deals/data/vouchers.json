@@ -1,5 +1,19 @@
 [
  {
+  "id": 4198462,
+  "merchant": "Breeze eSim",
+  "merchant_id": 84567,
+  "type": "promotion",
+  "title": "Holiday Sale: Buy 2+ eSIMs and save 10%",
+  "description": "",
+  "code": "",
+  "terms": "",
+  "start": "2026-12-05T08:00:00+00:00",
+  "end": "2026-12-21T08:00:00+00:00",
+  "url": "https://www.awin1.com/cread.php?awinmid=84567&awinaffid=3105665&ued=http%3A%2F%2Fbreezesim.com%2F",
+  "added": "2026-12-03T21:09:00+00:00"
+ },
+ {
   "id": 4164809,
   "merchant": "Breeze eSim",
   "merchant_id": 84567,
