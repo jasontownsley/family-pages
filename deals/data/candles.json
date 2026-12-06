@@ -3022,5 +3022,68 @@
   "label": "Autumn scent",
   "slot": "b",
   "release": "2026-12-05T18:04"
+ },
+ {
+  "id": "48164502470811-r3",
+  "brand": "Yankee Candle",
+  "name": "Snow Kissed Pine",
+  "kind": "Medium Jar Candle",
+  "blurb": "Notes of crisp frosty air, iced lavender, and a wave of aquatic freshness combine to capture the cool beauty of a holiday journey through a winter wonderland.",
+  "notes": [
+   "of crisp frosty air",
+   "iced lavender",
+   "and a wave of aquatic freshness combine to capture the cool beauty of a holiday journey through a winter wonderland. Fragrance Notes:",
+   "Watery Marine",
+   "Icy Snow"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Snow-Kissed-Pine-Medium-Jar-2247891.jpg?v=1776769663",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-snow-kissed-pine-signature-medium-jar-candle-2247891%3Fvariant%3D48164502470811",
+  "price": 18.75,
+  "date": "2026-12-06",
+  "label": "Christmas scent",
+  "slot": "a",
+  "release": "2026-12-06T13:03"
+ },
+ {
+  "id": "48164503322779-r2",
+  "brand": "Yankee Candle",
+  "name": "Warm Cashmere",
+  "kind": "Small Jar Candle",
+  "blurb": "The comforting embrace of your favorite sweater or blanket. Equal parts calming and luxurious, this cozy cashmere scent is warmed further by notes of golden amber and soft sandalwood.",
+  "notes": [
+   "Sun-Kissed Orange",
+   "Cashmere Wood",
+   "Golden Amber",
+   "Cardamom",
+   "Creamy Sandalwood"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Warm-Cashmere-Small-Jar-2244670.jpg?v=1776948865",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-warm-cashmere-signature-small-jar-candle-2244670%3Fvariant%3D48164503322779",
+  "price": 7.99,
+  "date": "2026-12-06",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-06T12:05"
+ },
+ {
+  "id": "48164501684379-r2",
+  "brand": "Yankee Candle",
+  "name": "Black Cherry",
+  "kind": "Reed Diffuser",
+  "blurb": "The rich, sweet and tart scent of deliciously ripe black cherries. The fragrance gains extra facets with touches of cinnamon and almond notes.",
+  "notes": [
+   "Cherry",
+   "Almond",
+   "Cherry",
+   "Cinnamon",
+   "Sweet Cherry"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Reed_Diffuser_Box_Silo_Black_Cherry.jpg?v=1781779440",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-black-cherry-reed-diffuser-100ml-2653176e%3Fvariant%3D48164501684379",
+  "price": 12.49,
+  "date": "2026-12-06",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-06T21:21"
  }
 ]
