@@ -3211,5 +3211,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-08T10:07"
+ },
+ {
+  "id": "48164499882139-r4",
+  "brand": "Yankee Candle",
+  "name": "Slow Bloom",
+  "kind": "Large Jar Candle",
+  "blurb": "Take a meandering stroll through a peaceful garden where dappled sunlight and gentle rains coax flowers into bloom. Breezy notes of sandalwood, jasmine, and whispering willow complement moments of carefree relaxation.",
+  "notes": [
+   "Sandalwood",
+   "Cedarwood",
+   "Carrot",
+   "Ylang Ylang",
+   "Rose"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Slow-Bloom-Large-Jar-2672617E.jpg?v=1776768783",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-slow-bloom-signature-large-jar-candle-2672617e%3Fvariant%3D48164499882139",
+  "price": 23.99,
+  "date": "2026-12-08",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-08T20:40"
+ },
+ {
+  "id": "48164504567963-r3",
+  "brand": "Yankee Candle",
+  "name": "Black Coconut",
+  "kind": "Small Jar Candle",
+  "blurb": "Fruity pineapple and coconut notes add color to a vibrant sunset in the tropics, promising an enticing evening. Mysterious musk, powdery florals, and woody notes help deliver this sensuous fragrance experience.",
+  "notes": [
+   "Fruity Pineapple",
+   "Coconut",
+   "Coconut Blossom",
+   "Powdery Notes",
+   "Woody Notes"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Black-Coconut-Small-Jar-2244650.jpg?v=1776432772",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-black-coconut-signature-small-jar-candle-2244650%3Fvariant%3D48164504567963",
+  "price": 7.99,
+  "date": "2026-12-08",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-08T17:02"
  }
 ]
