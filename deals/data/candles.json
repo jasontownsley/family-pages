@@ -3169,5 +3169,47 @@
   "label": "Autumn scent",
   "slot": "b",
   "release": "2026-12-07T19:19"
+ },
+ {
+  "id": "42933165883547-r4",
+  "brand": "Yankee Candle",
+  "name": "Peppermint Pinwheels",
+  "kind": "Large Jar Candle",
+  "blurb": "The scent of homemade peppermint pinwheel cookies made sweeter when shared with friends and family.",
+  "notes": [
+   "Sparkling Peppermint",
+   "Melted Butter",
+   "Sea Salt",
+   "Kettle Corn",
+   "Crushed Candy Cane"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Yankee-Candle-1721063E-01.jpg?v=1738775005",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-peppermint-pinwheels-signature-large-jar-candle-1721063e%3Fvariant%3D42933165883547",
+  "price": 29.99,
+  "date": "2026-12-08",
+  "label": "Christmas scent",
+  "slot": "a",
+  "release": "2026-12-08T12:32"
+ },
+ {
+  "id": "48164501422235-r3",
+  "brand": "Yankee Candle",
+  "name": "Lemon Lavender",
+  "kind": "Reed Diffuser",
+  "blurb": "The uplifting, zesty scent of lemon combines with soothing lavender aromas to create Lemon Lavender — a refreshing blend that brings a touch of serenity to your space. Herbal notes at the center of the fragrance and hints of spice in the base create a perfect balance of invigoration and relaxation.",
+  "notes": [
+   "Tangerine",
+   "Lemon",
+   "Aromatic Lavender",
+   "Fruity Notes",
+   "Orange"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Reed_Diffuser_Box_Silo_Lemon_Lavender.jpg?v=1781779593",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-lemon-lavender-reed-diffuser-100ml-2653179e%3Fvariant%3D48164501422235",
+  "price": 12.49,
+  "date": "2026-12-08",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-08T10:07"
  }
 ]
