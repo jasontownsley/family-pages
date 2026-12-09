@@ -3295,5 +3295,26 @@
   "label": "Christmas scent",
   "slot": "a",
   "release": "2026-12-09T12:29"
+ },
+ {
+  "id": "48164500209819-r4",
+  "brand": "Yankee Candle",
+  "name": "Dried Lavender and Oak",
+  "kind": "Large Jar Candle",
+  "blurb": "At an outdoor farmer’s market, the scents of hand-tied bunches of lavender combine with woodsy notes and spices. Enriching the scene are top notes of peppercorn and a base of cedarwood and vanilla.",
+  "notes": [
+   "White Peppercorn",
+   "Lavender",
+   "Bergamot",
+   "Davana",
+   "White Flowers"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Dried-Lavender-and-Oak-Large-Jar-2671949E-1.jpg?v=1776682261",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-dried-lavender-and-oak-signature-large-jar-candle-2671949e%3Fvariant%3D48164500209819",
+  "price": 23.99,
+  "date": "2026-12-09",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-09T16:31"
  }
 ]
