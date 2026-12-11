@@ -3335,5 +3335,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-10T11:44"
+ },
+ {
+  "id": "48164508893339",
+  "brand": "Yankee Candle",
+  "name": "Balsam and Cedar Fireside",
+  "kind": "Large Jar Candle",
+  "blurb": "A smoky twist on our timeless winter classic. Anchored by familiar woods and pine balsam scents, this crisp forest stroll is warmed at its base by notes of soft vanilla and the faintest fireplace embers.",
+  "notes": [
+   "Crisp Citrus",
+   "Herbs",
+   "Red Berry",
+   "Pine Balsam",
+   "Cedar"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Balsam-and-Cedar-Fireside-Large-Jar-2235503.jpg?v=1776417719",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-balsam-and-cedar-fireside-signature-large-jar-candle-2235503%3Fvariant%3D48164508893339",
+  "price": 23.99,
+  "date": "2026-12-11",
+  "label": "Christmas scent",
+  "slot": "a",
+  "release": "2026-12-11T13:14"
+ },
+ {
+  "id": "48736179421339",
+  "brand": "WoodWick",
+  "name": "Spiced Blackberry",
+  "kind": "Large Jar Candle",
+  "blurb": "Enticing notes of delightfully rich blackberry, spicy cinnamon and flaky, vanilla drizzled danish.",
+  "notes": [
+   "Tart Berries",
+   "Cassis Apple",
+   "Peach",
+   "Orange Zest",
+   "Coconut"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Woodwick-Spiced-Blackberry-Large-Jar-Candle-1.jpg?v=1613507589",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-spiced-blackberry-large-jar-candle-eol%3Fvariant%3D48736179421339",
+  "price": 21.99,
+  "date": "2026-12-11",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-11T09:59"
  }
 ]
