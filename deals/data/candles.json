@@ -3419,5 +3419,47 @@
   "label": "Christmas scent",
   "slot": "b",
   "release": "2026-12-11T16:23"
+ },
+ {
+  "id": "42933165555867-r4",
+  "brand": "Yankee Candle",
+  "name": "Christmas Cookie",
+  "kind": "Large Jar Candle",
+  "blurb": "Buttery rich, vanilla scented, holiday sugar cookies.",
+  "notes": [
+   "Creamy Vanilla Bean Nutmeg",
+   "Cinnamon",
+   "Sugar Vanilla",
+   "Butter",
+   "Baked Notes"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Christmas-Cookie-Large-Jar-2235525-1.jpg?v=1776437872",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-christmas-cookie-signature-large-jar-candle-1629976e%3Fvariant%3D42933165555867",
+  "price": 19.99,
+  "date": "2026-12-12",
+  "label": "Christmas scent",
+  "slot": "a",
+  "release": "2026-12-12T11:56"
+ },
+ {
+  "id": "42896099508379-r4",
+  "brand": "Yankee Candle",
+  "name": "Coconut Beach",
+  "kind": "Large Jar Candle",
+  "blurb": "A taste of the tropics - warm coconut notes blended with scents of pineapple and vanilla.",
+  "notes": [
+   "Salty Air",
+   "Pineapple",
+   "Fresh Coconut",
+   "Lei Blossom",
+   "Airy Musk"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Coconut-Beach-Large-Jar-2235529-1.jpg?v=1776505284",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-coconut-beach-signature-large-jar-candle-1629967e%3Fvariant%3D42896099508379",
+  "price": 23.99,
+  "date": "2026-12-12",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-12T13:10"
  }
 ]
