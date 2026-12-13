@@ -3503,5 +3503,26 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-13T09:23"
+ },
+ {
+  "id": "48164500570267-r4",
+  "brand": "Yankee Candle",
+  "name": "Spiced Pumpkin",
+  "kind": "Large Jar Candle",
+  "blurb": "Spiced Pumpkin is the essence of autumn. A smooth, comforting fragrance blends pumpkin with notes of cinnamon, nutmeg, and clove. A dash of mellow vanilla and baked aromas round out the base to create a warm, satisfying gourmand scent.",
+  "notes": [
+   "Citrus",
+   "Orange",
+   "Nutmeg",
+   "Spiced Pumpkin",
+   "Cinnamon"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Spiced-Pumpkin-Large-Jar-2671934E-1.jpg?v=1776786626",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-spiced-pumpkin-signature-large-jar-candle-2671934e%3Fvariant%3D48164500570267",
+  "price": 23.99,
+  "date": "2026-12-13",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-13T20:20"
  }
 ]
