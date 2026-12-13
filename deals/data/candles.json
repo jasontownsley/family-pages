@@ -3461,5 +3461,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-12T13:10"
+ },
+ {
+  "id": "48164500537499-r4",
+  "brand": "Yankee Candle",
+  "name": "Enchanting Cherry Blossom",
+  "kind": "Medium Jar Candle",
+  "blurb": "Decked in the warm glow of twinkling lights, the outdoor fir tree shimmers with drops of melted snow. Decorated with lavender sprigs and eucalyptus, its airy fragrance captures the natural beauty of the holidays.",
+  "notes": [
+   "Sparkling Aldehydes",
+   "Bergamot",
+   "Dewy Greens",
+   "Fir Needle",
+   "Lavender"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Enchanting-Cherry-Medium-Jar-2671935E.jpg?v=1776683384",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-enchanting-cherry-blossom-signature-medium-jar-candle-2671935e%3Fvariant%3D48164500537499",
+  "price": 19.99,
+  "date": "2026-12-13",
+  "label": "Christmas scent",
+  "slot": "a",
+  "release": "2026-12-13T12:44"
+ },
+ {
+  "id": "42933165752475-r4",
+  "brand": "Yankee Candle",
+  "name": "Red Apple Wreath",
+  "kind": "Large Jar Candle",
+  "blurb": "A happy holiday homecoming with the festive aroma of sweet apples, cinnamon, walnuts and maple.",
+  "notes": [
+   "Golden Apples",
+   "Cinnamon Leaf",
+   "Clove Apple Peel",
+   "Cracked Walnuts",
+   "Brown Sugar Amber"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Red-Apple-Wreath-Large-Jar-2236218-1.jpg?v=1776719881",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-red-apple-wreath-signature-large-jar-candle-1629977e%3Fvariant%3D42933165752475",
+  "price": 14.99,
+  "date": "2026-12-13",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-13T09:23"
  }
 ]
