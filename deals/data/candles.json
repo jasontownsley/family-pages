@@ -3566,5 +3566,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-14T12:40"
+ },
+ {
+  "id": "48164500734107-r5",
+  "brand": "Yankee Candle",
+  "name": "Sugared Cinnamon Apple",
+  "kind": "Medium Jar Candle",
+  "blurb": "The delicious aroma of crunchy apple slices sugared with cinnamon and vanilla. This sweet and spicy fragrance will make you crave the fruits of autumn — or a big mug of cider.",
+  "notes": [
+   "Apple Slices",
+   "Cinnamon Cider",
+   "Sugar",
+   "Fresh Vanilla",
+   "Nutmeg"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Sugared-Cinnamon-Apple-Medium-Jar-2671927E.jpg?v=1776797728",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-sugared-cinnamon-apple-signature-medium-jar-candle-2671927e%3Fvariant%3D48164500734107",
+  "price": 19.99,
+  "date": "2026-12-15",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-15T09:05"
+ },
+ {
+  "id": "48164507156635-r5",
+  "brand": "Yankee Candle",
+  "name": "Caramel Kiss",
+  "kind": "Large Jar Candle",
+  "blurb": "This sophisticated scent blends sweet and savory for an irresistible confectionary kiss. Notes of brown sugar and caramel cream are balanced by the scent of sea salt for a delectable fragrance experience.",
+  "notes": [
+   "Whipped Cream",
+   "Marshmallow",
+   "Lemon Peel",
+   "Sea Salt",
+   "Brown Sugar"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Caramel-Kiss-Large-Jar-2243878-1.jpg?v=1776437033",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-caramel-kiss-signature-large-jar-candle-2243878%3Fvariant%3D48164507156635",
+  "price": 23.99,
+  "date": "2026-12-15",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-15T09:46"
  }
 ]
