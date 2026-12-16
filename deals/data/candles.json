@@ -3671,5 +3671,26 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-16T08:27"
+ },
+ {
+  "id": "48164501684379-r3",
+  "brand": "Yankee Candle",
+  "name": "Black Cherry",
+  "kind": "Reed Diffuser",
+  "blurb": "The rich, sweet and tart scent of deliciously ripe black cherries. The fragrance gains extra facets with touches of cinnamon and almond notes.",
+  "notes": [
+   "Cherry",
+   "Almond",
+   "Cherry",
+   "Cinnamon",
+   "Sweet Cherry"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Reed_Diffuser_Box_Silo_Black_Cherry.jpg?v=1781779440",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-black-cherry-reed-diffuser-100ml-2653176e%3Fvariant%3D48164501684379",
+  "price": 12.49,
+  "date": "2026-12-16",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-16T20:49"
  }
 ]
