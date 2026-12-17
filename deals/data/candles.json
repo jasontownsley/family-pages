@@ -3692,5 +3692,47 @@
   "label": "Autumn scent",
   "slot": "b",
   "release": "2026-12-16T20:49"
+ },
+ {
+  "id": "48164502339739",
+  "brand": "Yankee Candle",
+  "name": "Woodland Spice",
+  "kind": "Large Jar Candle",
+  "blurb": "This fragrance captures the rich warmth of the season with notes of juicy plum, amber, and a blend of holiday spices, creating an inviting, cosy atmosphere, perfect for embracing the elegance and charm of the holidays in every moment.",
+  "notes": [
+   "Rich Plum",
+   "Velvet Peach",
+   "Cherry Jam",
+   "Warm Cinnamon",
+   "Anise"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Woodland-Spice-Large-Jar-2247892.jpg?v=1776943980",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-woodland-spice-signature-large-jar-candle-2247892%3Fvariant%3D48164502339739",
+  "price": 14.99,
+  "date": "2026-12-17",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-17T13:30"
+ },
+ {
+  "id": "48164506501275-r5",
+  "brand": "Yankee Candle",
+  "name": "Seaside Woods",
+  "kind": "Large Jar Candle",
+  "blurb": "Experience a cozy, secluded coastal escape. Warm scents of sun-dried driftwood and soft orange blossoms are met with hints of citrus, evoking the quietude of a balmy shoreline.",
+  "notes": [
+   "Orange Blossoms",
+   "Cool Citrus",
+   "Sweet Alyssum",
+   "Acacia",
+   "Cottonwood"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Seaside-Woods-Large-Jar-2243919-1.jpg?v=1776766355",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-seaside-woods-signature-large-jar-candle-2243919%3Fvariant%3D48164506501275",
+  "price": 23.99,
+  "date": "2026-12-17",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-17T09:07"
  }
 ]
