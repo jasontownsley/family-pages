@@ -3734,5 +3734,26 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-17T09:07"
+ },
+ {
+  "id": "48164501258395-r4",
+  "brand": "Yankee Candle",
+  "name": "Amber and Sandalwood",
+  "kind": "Reed Diffuser",
+  "blurb": "Warm yourself on a secluded beach with sun-drenched notes of driftwood, amber, and cardamom. Hints of caramel and patchouli round out this relaxing fragrance experience.",
+  "notes": [
+   "Pepper",
+   "Tonka Bean",
+   "Cardamom",
+   "Caramel",
+   "Lavender"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Reed_Diffuser_Box_Silo_Amber_Sandalwood.jpg?v=1781779396",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-amber-and-sandalwood-reed-diffuser-100ml-2653182e%3Fvariant%3D48164501258395",
+  "price": 12.49,
+  "date": "2026-12-17",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-17T19:47"
  }
 ]
