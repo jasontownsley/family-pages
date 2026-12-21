@@ -3921,5 +3921,26 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-21T12:24"
+ },
+ {
+  "id": "48164502929563-r2",
+  "brand": "Yankee Candle",
+  "name": "Crackling Embers",
+  "kind": "Large Jar Candle",
+  "blurb": "Rich notes of charred wood, warm spices, and earthy charcoal evoke the festive spirit of winter journeys, where the crackle of coal and the crisp air create a cosy, seasonal atmosphere.",
+  "notes": [
+   "Cinnamon",
+   "Nutmeg",
+   "Cardamom",
+   "Black Pepper",
+   "Warm Spices"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Crackling-Embers-Large-Jar-2247792.jpg?v=1776505736",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-crackling-embers-signature-large-jar-candle-2247792%3Fvariant%3D48164502929563",
+  "price": 14.99,
+  "date": "2026-12-21",
+  "label": "Christmas scent",
+  "slot": "b",
+  "release": "2026-12-21T20:52"
  }
 ]
