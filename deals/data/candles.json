@@ -3984,5 +3984,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-22T13:05"
+ },
+ {
+  "id": "48736179224731-r5",
+  "brand": "WoodWick",
+  "name": "White Teak",
+  "kind": "Large Jar Candle",
+  "blurb": "A nuanced blend of aromas, crisp balsam branches mixed with sandalwood, and oak with hints of moss of tree and cedarwood.",
+  "notes": [
+   "Fresh",
+   "Marine",
+   "Lavender White Teak",
+   "Fir Balsam",
+   "Oak"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Woodwick-White-Teak-Large-Jar-Candle-1.jpg?v=1739443040",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-white-teak-large-jar-candle-eol%3Fvariant%3D48736179224731",
+  "price": 25.99,
+  "date": "2026-12-22",
+  "label": "Christmas scent",
+  "slot": "b",
+  "release": "2026-12-22T20:31"
+ },
+ {
+  "id": "42896099508379-r5",
+  "brand": "Yankee Candle",
+  "name": "Coconut Beach",
+  "kind": "Large Jar Candle",
+  "blurb": "A taste of the tropics - warm coconut notes blended with scents of pineapple and vanilla.",
+  "notes": [
+   "Salty Air",
+   "Pineapple",
+   "Fresh Coconut",
+   "Lei Blossom",
+   "Airy Musk"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Coconut-Beach-Large-Jar-2235529-1.jpg?v=1776505284",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-coconut-beach-signature-large-jar-candle-1629967e%3Fvariant%3D42896099508379",
+  "price": 23.99,
+  "date": "2026-12-22",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-22T21:07"
  }
 ]
