@@ -4423,5 +4423,26 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-30T10:27"
+ },
+ {
+  "id": "48736181026971-r3",
+  "brand": "WoodWick",
+  "name": "Fireside",
+  "kind": "Ellipse Jar Candle",
+  "blurb": "The balance of the rich scents of amber, vetiver and musk to perfectly capture the essence of a perfect evening by a warm fire.",
+  "notes": [
+   "Italian Bergamot",
+   "Apple Peel",
+   "Golden Amber",
+   "Black Oak",
+   "Smoked Mahogany"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Woodwick-Fireside-Ellipse-Jar-Candle-2.jpg?v=1739442833",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-fireside-ellipse-jar-candle-eol%3Fvariant%3D48736181026971",
+  "price": 27.99,
+  "date": "2026-12-30",
+  "label": "Autumn scent",
+  "slot": "b",
+  "release": "2026-12-30T19:55"
  }
 ]
