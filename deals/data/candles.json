@@ -4444,5 +4444,47 @@
   "label": "Autumn scent",
   "slot": "b",
   "release": "2026-12-30T19:55"
+ },
+ {
+  "id": "48164502929563-r3",
+  "brand": "Yankee Candle",
+  "name": "Crackling Embers",
+  "kind": "Large Jar Candle",
+  "blurb": "Rich notes of charred wood, warm spices, and earthy charcoal evoke the festive spirit of winter journeys, where the crackle of coal and the crisp air create a cosy, seasonal atmosphere.",
+  "notes": [
+   "Cinnamon",
+   "Nutmeg",
+   "Cardamom",
+   "Black Pepper",
+   "Warm Spices"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Crackling-Embers-Large-Jar-2247792.jpg?v=1776505736",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-crackling-embers-signature-large-jar-candle-2247792%3Fvariant%3D48164502929563",
+  "price": 14.99,
+  "date": "2026-12-31",
+  "label": "Christmas scent",
+  "slot": "a",
+  "release": "2026-12-31T11:50"
+ },
+ {
+  "id": "48736179421339-r3",
+  "brand": "WoodWick",
+  "name": "Spiced Blackberry",
+  "kind": "Large Jar Candle",
+  "blurb": "Enticing notes of delightfully rich blackberry, spicy cinnamon and flaky, vanilla drizzled danish.",
+  "notes": [
+   "Tart Berries",
+   "Cassis Apple",
+   "Peach",
+   "Orange Zest",
+   "Coconut"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Woodwick-Spiced-Blackberry-Large-Jar-Candle-1.jpg?v=1613507589",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-spiced-blackberry-large-jar-candle-eol%3Fvariant%3D48736179421339",
+  "price": 21.99,
+  "date": "2026-12-31",
+  "label": "Autumn scent",
+  "slot": "a",
+  "release": "2026-12-31T13:00"
  }
 ]
