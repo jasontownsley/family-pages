@@ -4528,5 +4528,47 @@
   "label": "Candle of the day",
   "slot": "a",
   "release": "2027-01-01T10:03"
+ },
+ {
+  "id": "37975402676379",
+  "brand": "WoodWick",
+  "name": "Linen",
+  "kind": "Medium Jar Candle",
+  "blurb": "The fresh scent of crisp, clean linen drying in a warm summer breeze.",
+  "notes": [
+   "Sparkling Aldehydes",
+   "Lemon Zest",
+   "Fresh Squeezed Orange",
+   "Green Apple",
+   "Lily of the Valley"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Woodwick-Linen-Medium-Jar-1.jpg?v=1739442896",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-linen-medium-jar-candle%3Fvariant%3D37975402676379",
+  "price": 19.99,
+  "date": "2027-01-01",
+  "label": "Candle of the day",
+  "slot": "b",
+  "release": "2027-01-01T17:05"
+ },
+ {
+  "id": "42896099016859",
+  "brand": "Yankee Candle",
+  "name": "A Calm and Quiet Place",
+  "kind": "Large Jar Candle",
+  "blurb": "A meditative fragrance - balanced and centred with gentle jasmine, a whisper of patchouli and warm amber musk.",
+  "notes": [
+   "Mandarin Leaf",
+   "Jasmine",
+   "Cedarwood",
+   "Patchouli",
+   "Sandalwood"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/A-Calm-and-Quiet-Place-Large-Jar-2236226-1.jpg?v=1783102880",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-a-calm-and-quiet-place-signature-large-jar-candle-1701373e%3Fvariant%3D42896099016859",
+  "price": 23.99,
+  "date": "2027-01-01",
+  "label": "Candle of the day",
+  "slot": "b",
+  "release": "2027-01-01T15:57"
  }
 ]
