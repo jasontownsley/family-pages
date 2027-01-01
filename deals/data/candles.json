@@ -4486,5 +4486,47 @@
   "label": "Autumn scent",
   "slot": "a",
   "release": "2026-12-31T13:00"
+ },
+ {
+  "id": "37975172907163",
+  "brand": "WoodWick",
+  "name": "Lavender Spa",
+  "kind": "Large Jar Candle",
+  "blurb": "Recreate a day at the spa with the relaxing scents of specially blended lavender and eucalyptus essential oils.",
+  "notes": [
+   "Herbal",
+   "Green",
+   "Lavender",
+   "Herbal",
+   "Lavender"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Woodwick-Lavender-Spa-Large-Jar-Candle-1.jpg?v=1739442890",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-lavender-spa-large-jar-candle%3Fvariant%3D37975172907163",
+  "price": 16.99,
+  "date": "2027-01-01",
+  "label": "Candle of the day",
+  "slot": "a",
+  "release": "2027-01-01T11:01"
+ },
+ {
+  "id": "48164500766875",
+  "brand": "Yankee Candle",
+  "name": "Tangerine and Vanilla",
+  "kind": "Large Jar Candle",
+  "blurb": "A classic frozen treat of sweet-tart orange blended with vanilla cream — ready to be enjoyed on a warm day. Refreshing tangerine notes mingle with the scents of creamy vanilla and a sprinkle of sugar for this anytime indulgence.",
+  "notes": [
+   "Sparkly Tangerine",
+   "Mandarin Bellini",
+   "Orchard Nectarine",
+   "Rose",
+   "Creamy Vanilla"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Tangerine-and-Vanilla-Large-Jar-2671922E-1.jpg?v=1776798744",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-tangerine-and-vanilla-signature-large-jar-candle-2671922e%3Fvariant%3D48164500766875",
+  "price": 23.99,
+  "date": "2027-01-01",
+  "label": "Candle of the day",
+  "slot": "a",
+  "release": "2027-01-01T10:03"
  }
 ]
