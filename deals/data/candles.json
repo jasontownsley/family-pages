@@ -4570,5 +4570,47 @@
   "label": "Candle of the day",
   "slot": "b",
   "release": "2027-01-01T15:57"
+ },
+ {
+  "id": "48736179388571",
+  "brand": "WoodWick",
+  "name": "Vanilla and Sea Salt",
+  "kind": "Ellipse Jar Candle",
+  "blurb": "The scent of soft vanilla blossoms swirled with notes of sea salt and jasmine.",
+  "notes": [
+   "Green",
+   "Fruity",
+   "Marine",
+   "Apple",
+   "Jasmine"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Woodwick-Vanilla-And-Sea-Salt-Ellipse-Jar-Candle-3_7170ca7e-1c8f-466c-ace7-585143e4218c.jpg?v=1781435198",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-vanilla-and-sea-salt-ellipse-jar-candle-eol%3Fvariant%3D48736179388571",
+  "price": 27.99,
+  "date": "2027-01-02",
+  "label": "Candle of the day",
+  "slot": "a",
+  "release": "2027-01-02T13:36"
+ },
+ {
+  "id": "42896099541147",
+  "brand": "Yankee Candle",
+  "name": "Cucumber Mint Cooler",
+  "kind": "Large Jar Candle",
+  "blurb": "Experience the fragrance of a zesty drink with aromas of refreshing cucumber, lemon, and mint. Perfect for a summer’s day in the park.",
+  "notes": [
+   "Lemon",
+   "Eucalyptus",
+   "Orange",
+   "Spearmint",
+   "Grapefruit"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Cucumber-Mint-Large-Jar-2236260-1.jpg?v=1776681510",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-cucumber-mint-cooler-signature-large-jar-candle-1728894e%3Fvariant%3D42896099541147",
+  "price": 23.99,
+  "date": "2027-01-02",
+  "label": "Candle of the day",
+  "slot": "a",
+  "release": "2027-01-02T11:45"
  }
 ]
