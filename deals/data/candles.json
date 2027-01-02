@@ -4612,5 +4612,47 @@
   "label": "Candle of the day",
   "slot": "a",
   "release": "2027-01-02T11:45"
+ },
+ {
+  "id": "37975398580379",
+  "brand": "WoodWick",
+  "name": "Black Cherry",
+  "kind": "Medium Jar Candle",
+  "blurb": "The indulgent sweet scents of juicy, ripe black cherries.",
+  "notes": [
+   "Cherry",
+   "Almond",
+   "Cherry",
+   "Cinnamon",
+   "Sweet Cherry"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Woodwick-Black-Cherry-Medium-Jar-1.jpg?v=1739442765",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-black-cherry-medium-jar-candle%3Fvariant%3D37975398580379",
+  "price": 19.99,
+  "date": "2027-01-02",
+  "label": "Candle of the day",
+  "slot": "b",
+  "release": "2027-01-02T16:17"
+ },
+ {
+  "id": "42896099770523",
+  "brand": "Yankee Candle",
+  "name": "Lilac Blossoms",
+  "kind": "Large Jar Candle",
+  "blurb": "The fragrance of an alluring grove of lavender, white and deep purple lilacs.",
+  "notes": [
+   "Dewy Greens",
+   "Water Lily",
+   "Bergamot",
+   "Lilac Petals",
+   "Hyacinth"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Lilac-Blossoms-Large-Jar-2235592-1.jpg?v=1776698206",
+  "url": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3105665&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-lilac-blossoms-signature-large-jar-candle-1629963e%3Fvariant%3D42896099770523",
+  "price": 23.99,
+  "date": "2027-01-02",
+  "label": "Candle of the day",
+  "slot": "b",
+  "release": "2027-01-02T17:02"
  }
 ]
